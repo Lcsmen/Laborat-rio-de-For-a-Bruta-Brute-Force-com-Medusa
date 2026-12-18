@@ -36,4 +36,4 @@ Este repositório documenta um laboratório prático de ataque de força bruta u
 ### 1. Clonar o repositório
 ```bash
 git clone [https://github.com/Lcsmen/Laborat-rio-de-For-a-Bruta-Brute-Force-com-Medusa.git](https://github.com/Lcsmen/Laborat-rio-de-For-a-Bruta-Brute-Force-com-Medusa.git)
-cd SEU-REPOSITORIO
+
